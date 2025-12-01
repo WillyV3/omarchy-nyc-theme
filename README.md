@@ -2,6 +2,8 @@
 
 Dark theme with blue accents.
 
+![preview](preview.png)
+
 ## Install
 
 ```
