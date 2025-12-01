@@ -1,0 +1,41 @@
+@define-color text #ffffff;
+@define-color base #121212;
+@define-color border #6887b6;
+@define-color foreground #ffffff;
+@define-color background #121212;
+@define-color accent #6887b6;
+
+window .box-wrapper {
+  background: rgba(18, 18, 18, 0.9);
+  padding: 8px;
+  color: @text;
+  border: 1px solid alpha(@border, 0.4);
+}
+
+window .search-container,
+window .search {
+  background: transparent;
+  color: @foreground;
+  border: none;
+  border-bottom: 1px solid alpha(@border, 0.3);
+  padding: 8px 12px;
+  margin: 0 4px 8px 4px;
+}
+
+window .input {
+  color: @text;
+}
+
+child {
+  padding: 4px 8px;
+  background: transparent;
+}
+
+child:hover .item-box,
+child:selected .item-box {
+  background: alpha(@accent, 0.15);
+}
+
+child:selected .item-text {
+  color: @accent;
+}
